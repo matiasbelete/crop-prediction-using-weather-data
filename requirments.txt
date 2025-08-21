@@ -1,0 +1,11 @@
+ipykernel==6.29.3
+ipython==8.12.3
+matplotlib-inline==0.1.6
+numpy==1.24.4
+pandas==2.0.3
+plotly==5.19.0
+seaborn
+scikit-learn
+imbalanced-learn
+xgboost
+chefboost
